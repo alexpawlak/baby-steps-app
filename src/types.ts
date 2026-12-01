@@ -4,7 +4,7 @@ export type Domain =
   | "cognitive_learning"
   | "movement_physical";
 
-export type SourceId = "cdc_2m" | "cdc_4m" | "aap_reflexes" | "aap_1m" | "aap_2_4m" | "nhs_lincs_0_3m" | "gosh_0_12m" | "cdc_6m" | "aap_move_4_7m" | "aap_lang_4_7m";
+export type SourceId = "cdc_2m" | "cdc_4m" | "aap_reflexes" | "aap_1m" | "aap_2_4m" | "nhs_lincs_0_3m" | "gosh_0_12m" | "cdc_6m" | "aap_move_4_7m" | "aap_lang_4_7m" | "nhs_lincs_3_6m" | "nhs_camb_6m";
 
 export type Milestone = {
   id: string;

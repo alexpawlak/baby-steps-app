@@ -94,3 +94,10 @@ These milestones are in `src/data.ts` without an `image`. Generate them with the
 | cdc_06m_movement_roll | Baby mid-roll from tummy to back on a mat, one arm swinging over. |
 | cdc_06m_movement_sit_hands | Baby sitting with both hands planted on the mat in front, adult hands close behind. |
 | aap_07m_movement_roll_both | Two small baby poses side by side: back to tummy and tummy to back, with a curved arrow. |
+| nhs_36m_reach_bat | Baby on their back batting a dangling coral toy with one hand. |
+| nhs_36m_reach_together | Baby on tummy looking at and reaching for a yellow toy with both hands. |
+| nhs_36m_movement_look_feet | Baby on their back with head lifted, looking down at their feet. |
+| nhs_36m_movement_bounce | Adult hands holding a baby upright, baby bouncing on their feet on a mat. |
+| nhs_06m_social_lift | Baby with both arms stretched up toward an adult's hands. |
+| nhs_06m_movement_sit_moment | Baby sitting briefly on a mat with soft cushions around, adult hands close. |
+| aap_06m_movement_transfer | Baby passing a sage-green rattle from one hand to the other. |

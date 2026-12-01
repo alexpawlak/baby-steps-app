@@ -12,6 +12,8 @@ export const sources: Record<SourceId, { short: string; label: string; url: stri
   cdc_6m: { short: "CDC", label: "CDC — Milestones by 6 months", url: "https://www.cdc.gov/act-early/milestones/6-months.html" },
   aap_move_4_7m: { short: "AAP", label: "AAP HealthyChildren — Movement milestones, 4 to 7 months", url: "https://www.healthychildren.org/English/ages-stages/baby/Pages/Movement-4-to-7-Months.aspx" },
   aap_lang_4_7m: { short: "AAP", label: "AAP HealthyChildren — Language development, 4 to 7 months", url: "https://www.healthychildren.org/English/ages-stages/baby/pages/Language-Development-4-to-7-Months.aspx" },
+  nhs_lincs_3_6m: { short: "NHS", label: "NHS Lincolnshire Children’s Therapy — 3 to 6 months", url: "https://www.lincolnshirechildrenstherapyservices.nhs.uk/what-typical-development/0-2-years/3-6-months" },
+  nhs_camb_6m: { short: "NHS", label: "NHS Cambridgeshire and Peterborough — 6 month milestones", url: "https://cambspborochildrenshealth.nhs.uk/child-development-and-growing-up/milestones/6-months" },
   gosh_0_12m: { short: "NHS", label: "Great Ormond Street Hospital — Speech and language, birth to 12 months", url: "https://www.gosh.nhs.uk/conditions-and-treatments/procedures-and-treatments/speech-and-language-development-birth-12-months/" },
 };
 
@@ -81,6 +83,13 @@ export const milestones: Milestone[] = [
   { id: "cdc_06m_movement_roll", domain: "movement_physical", text: "Rolls from tummy to back", fromDays: 105, toDays: 182, source: "cdc_6m", activity: "Put toys just out of reach, to one side, during supervised floor play." },
   { id: "cdc_06m_movement_sit_hands", domain: "movement_physical", text: "Leans on hands to support themselves when sitting", fromDays: 126, toDays: 182, source: "cdc_6m", activity: "Hold them up in a sitting position and give them toys to look at while they balance." },
   { id: "aap_07m_movement_roll_both", domain: "movement_physical", text: "Rolls both ways, tummy to back and back to tummy", fromDays: 147, toDays: 210, source: "aap_move_4_7m" },
+  { id: "nhs_36m_reach_bat", domain: "cognitive_learning", text: "Reaches and bats at toys", fromDays: 91, toDays: 140, source: "nhs_lincs_3_6m", activity: "Dangle a soft toy just within reach during floor play." },
+  { id: "nhs_36m_reach_together", domain: "cognitive_learning", text: "Uses head, hands and eyes together to reach for what interests them", fromDays: 119, toDays: 182, source: "nhs_lincs_3_6m" },
+  { id: "nhs_36m_movement_look_feet", domain: "movement_physical", text: "Lifts head to look at their feet when lying on their back", fromDays: 105, toDays: 182, source: "nhs_lincs_3_6m" },
+  { id: "nhs_36m_movement_bounce", domain: "movement_physical", text: "Takes weight through their legs and bounces when held standing", fromDays: 105, toDays: 182, source: "nhs_lincs_3_6m", activity: "Hold them securely under the arms and let them stand and bounce while you name what you see." },
+  { id: "nhs_06m_social_lift", domain: "social_emotional", text: "Holds hands up to be lifted", fromDays: 140, toDays: 210, source: "nhs_camb_6m" },
+  { id: "nhs_06m_movement_sit_moment", domain: "movement_physical", text: "Sits by themselves for a moment", fromDays: 147, toDays: 224, source: "nhs_lincs_3_6m", activity: "Practise supported sitting on the floor with soft cushions around and an adult within arm’s reach." },
+  { id: "aap_06m_movement_transfer", domain: "movement_physical", text: "Passes a toy from one hand to the other", fromDays: 168, toDays: 238, source: "aap_move_4_7m" },
 ];
 
 export const domainMeta: Record<Domain, { label: string; symbol: string; colour: string }> = {
