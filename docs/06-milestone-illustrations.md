@@ -72,3 +72,25 @@ Convert with: `cwebp -q 80 -resize 512 512 in.png -o <id>.webp` (or Squoosh.app)
 | cdc_04m_social_chuckle | Baby laughing while an adult blows a raspberry on their tummy. |
 | cdc_04m_social_attention | Baby reaching and cooing toward an adult to get their attention. |
 | cdc_04m_movement_forearms | Baby on tummy propped up on forearms, chest lifted, adult nearby. |
+
+## Months 3–6 scenes (images still to generate)
+
+These milestones are in `src/data.ts` without an `image`. Generate them with the same base style, then add `image: "milestones/<id>.webp"`.
+
+| Milestone id | Scene (append after the base style) |
+| --- | --- |
+| cdc_06m_social_familiar | Baby looking happily toward a familiar adult's partial smiling face, arms reaching. |
+| cdc_06m_social_laugh | Baby laughing with an open smile while an adult hand plays peekaboo. |
+| cdc_06m_social_mirror | Baby held up to a round baby-safe mirror, smiling at their reflection. |
+| cdc_06m_language_turns | Adult and baby face to face, alternating soft sound curves between them. |
+| aap_07m_language_babble | Baby sitting propped up with a row of small repeated sound curves (no letters). |
+| cdc_06m_language_raspberry | Baby sticking out their tongue, small spray dots in the air. |
+| cdc_06m_language_squeal | Baby excited with a wide open mouth and one bright yellow sound burst. |
+| cdc_06m_cognitive_mouth | Baby holding a large soft sage-green ring toy up to their mouth, adult hand nearby. |
+| cdc_06m_cognitive_reach | Baby on their tummy stretching one arm toward a coral toy just out of reach. |
+| cdc_06m_cognitive_food | Baby sitting in an adult's lap turning head away from a spoon, lips closed. |
+| aap_06m_movement_feet | Baby on their back holding both feet with their hands. |
+| cdc_06m_movement_straight_arms | Baby on tummy pushing up on straight arms, chest lifted, adult nearby. |
+| cdc_06m_movement_roll | Baby mid-roll from tummy to back on a mat, one arm swinging over. |
+| cdc_06m_movement_sit_hands | Baby sitting with both hands planted on the mat in front, adult hands close behind. |
+| aap_07m_movement_roll_both | Two small baby poses side by side: back to tummy and tummy to back, with a curved arrow. |

@@ -9,11 +9,15 @@ export const sources: Record<SourceId, { short: string; label: string; url: stri
   aap_1m: { short: "AAP", label: "AAP HealthyChildren — Milestones at 1 month", url: "https://www.healthychildren.org/English/ages-stages/baby/Pages/Developmental-Milestones-1-Month.aspx" },
   aap_2_4m: { short: "AAP", label: "AAP HealthyChildren — Milestones at 2 and 4 months", url: "https://www.healthychildren.org/English/ages-stages/baby/Pages/Developmental-Milestones-3-Months.aspx" },
   nhs_lincs_0_3m: { short: "NHS", label: "NHS Lincolnshire Children’s Therapy — Birth to 3 months", url: "https://www.lincolnshirechildrenstherapyservices.nhs.uk/what-typical-development/0-2-years/0-3-months" },
+  cdc_6m: { short: "CDC", label: "CDC — Milestones by 6 months", url: "https://www.cdc.gov/act-early/milestones/6-months.html" },
+  aap_move_4_7m: { short: "AAP", label: "AAP HealthyChildren — Movement milestones, 4 to 7 months", url: "https://www.healthychildren.org/English/ages-stages/baby/Pages/Movement-4-to-7-Months.aspx" },
+  aap_lang_4_7m: { short: "AAP", label: "AAP HealthyChildren — Language development, 4 to 7 months", url: "https://www.healthychildren.org/English/ages-stages/baby/pages/Language-Development-4-to-7-Months.aspx" },
   gosh_0_12m: { short: "NHS", label: "Great Ormond Street Hospital — Speech and language, birth to 12 months", url: "https://www.gosh.nhs.uk/conditions-and-treatments/procedures-and-treatments/speech-and-language-development-birth-12-months/" },
 };
 
 // Windows run from when a behaviour usually starts to show to the age by which most babies do it.
 // CDC checkpoints mark what 75% of babies do by that age (2 months ≈ 9 weeks, 4 months ≈ 17 weeks);
+// 6 months = 26 weeks (182 days); AAP items run to about 7 months (210 days).
 // start ages come from AAP and NHS guidance and are approximate.
 export const milestones: Milestone[] = [
   // Birth: reflexes and first behaviours
@@ -60,6 +64,23 @@ export const milestones: Milestone[] = [
   { id: "cdc_04m_social_chuckle", domain: "social_emotional", text: "Chuckles when you try to make them laugh", fromDays: 70, toDays: 119, source: "cdc_4m", image: "milestones/cdc_04m_social_chuckle.webp" },
   { id: "cdc_04m_social_attention", domain: "social_emotional", text: "Looks, moves, or makes sounds to keep your attention", fromDays: 70, toDays: 119, source: "cdc_4m", image: "milestones/cdc_04m_social_attention.webp" },
   { id: "cdc_04m_movement_forearms", domain: "movement_physical", text: "Pushes up onto elbows or forearms during tummy time", fromDays: 70, toDays: 119, source: "cdc_4m", image: "milestones/cdc_04m_movement_forearms.webp" },
+
+  // Months 3–6: towards the 6-month checkpoint (no illustrations yet; see docs/06-milestone-illustrations.md)
+  { id: "cdc_06m_social_familiar", domain: "social_emotional", text: "Knows familiar people", fromDays: 91, toDays: 182, source: "cdc_6m", activity: "Play back-and-forth: when they smile, you smile; when they make sounds, copy them." },
+  { id: "cdc_06m_social_laugh", domain: "social_emotional", text: "Laughs", fromDays: 91, toDays: 182, source: "cdc_6m", activity: "Try funny faces, peekaboo, or gentle silly sounds, and watch which ones they like." },
+  { id: "cdc_06m_social_mirror", domain: "social_emotional", text: "Likes to look at themselves in a mirror", fromDays: 105, toDays: 182, source: "cdc_6m", activity: "Hold them near a baby-safe mirror and name what you both see." },
+  { id: "cdc_06m_language_turns", domain: "language_communication", text: "Takes turns making sounds with you", fromDays: 105, toDays: 182, source: "cdc_6m", activity: "Copy their sounds, then pause and wait for their reply." },
+  { id: "aap_07m_language_babble", domain: "language_communication", text: "Babbles, making repeated sounds", fromDays: 119, toDays: 210, source: "aap_lang_4_7m", activity: "Name things you see on a walk and respond when they babble back." },
+  { id: "cdc_06m_language_raspberry", domain: "language_communication", text: "Blows “raspberries” (sticks tongue out and blows)", fromDays: 119, toDays: 182, source: "cdc_6m", activity: "Blow a gentle raspberry at them and see if they copy it." },
+  { id: "cdc_06m_language_squeal", domain: "language_communication", text: "Makes squealing noises", fromDays: 119, toDays: 182, source: "cdc_6m" },
+  { id: "cdc_06m_cognitive_mouth", domain: "cognitive_learning", text: "Puts things in their mouth to explore them", fromDays: 91, toDays: 182, source: "cdc_6m", activity: "Offer clean, baby-safe toys that are too big to swallow, and stay close." },
+  { id: "cdc_06m_cognitive_reach", domain: "cognitive_learning", text: "Reaches to grab a toy they want", fromDays: 105, toDays: 182, source: "cdc_6m", activity: "Place a favourite toy just within reach during floor play." },
+  { id: "cdc_06m_cognitive_food", domain: "cognitive_learning", text: "Closes lips to show they don’t want more food", fromDays: 126, toDays: 182, source: "cdc_6m", activity: "Learn their hunger and full cues. Talk with your doctor about when to start solid foods." },
+  { id: "aap_06m_movement_feet", domain: "movement_physical", text: "Grabs their feet and toes", fromDays: 126, toDays: 210, source: "aap_move_4_7m" },
+  { id: "cdc_06m_movement_straight_arms", domain: "movement_physical", text: "Pushes up with straight arms when on tummy", fromDays: 105, toDays: 182, source: "cdc_6m", activity: "Supervised tummy time on a firm floor with a toy at eye level." },
+  { id: "cdc_06m_movement_roll", domain: "movement_physical", text: "Rolls from tummy to back", fromDays: 105, toDays: 182, source: "cdc_6m", activity: "Put toys just out of reach, to one side, during supervised floor play." },
+  { id: "cdc_06m_movement_sit_hands", domain: "movement_physical", text: "Leans on hands to support themselves when sitting", fromDays: 126, toDays: 182, source: "cdc_6m", activity: "Hold them up in a sitting position and give them toys to look at while they balance." },
+  { id: "aap_07m_movement_roll_both", domain: "movement_physical", text: "Rolls both ways, tummy to back and back to tummy", fromDays: 147, toDays: 210, source: "aap_move_4_7m" },
 ];
 
 export const domainMeta: Record<Domain, { label: string; symbol: string; colour: string }> = {
